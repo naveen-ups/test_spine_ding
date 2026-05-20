@@ -1,0 +1,142 @@
+{
+  "skeleton": {
+    "spine": "4.2.xx",
+    "x": -126,
+    "y": -126,
+    "width": 252,
+    "height": 252
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "main",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "fx_slot",
+      "bone": "main",
+      "attachment": "coin_electric"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "fx_slot": {
+          "coin_electric": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "width": 252,
+            "height": 252,
+            "scaleX": 1,
+            "scaleY": 1
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "idle": {
+      "bones": {
+        "main": {
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 0.15,
+              "x": 1.1760000000000002,
+              "y": 0.8899999999999999
+            },
+            {
+              "time": 0.3,
+              "x": 0.8899999999999999,
+              "y": 1.1760000000000002
+            },
+            {
+              "time": 0.5,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 1,
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.5,
+              "angle": 20
+            },
+            {
+              "time": 1,
+              "angle": 0
+            }
+          ]
+        }
+      },
+      "slots": {
+        "fx_slot": {
+          "rgba": [
+            {
+              "time": 0,
+              "color": "ffea00ff"
+            },
+            {
+              "time": 0.25,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffea00ff"
+            },
+            {
+              "time": 1,
+              "color": "ffea00ff"
+            }
+          ]
+        }
+      }
+    },
+    "strike": {
+      "bones": {
+        "main": {
+          "scale": [
+            {
+              "time": 0,
+              "x": -0.10000000000000009,
+              "y": -0.10000000000000009
+            },
+            {
+              "time": 0.1,
+              "x": 1.88,
+              "y": 1.88
+            },
+            {
+              "time": 0.25,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 1.2,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "skeleton": {
+    "spine": "4.2.xx",
+    "x": -126,
+    "y": -126,
+    "width": 252,
+    "height": 252
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "main",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "fx_slot",
+      "bone": "main",
+      "attachment": "wild_storm"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "fx_slot": {
+          "wild_storm": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "width": 252,
+            "height": 252,
+            "scaleX": 1,
+            "scaleY": 1
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "idle": {
+      "bones": {
+        "main": {
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.78,
+              "y": 0.78
+            },
+            {
+              "time": 0.33,
+              "x": 1.2200000000000002,
+              "y": 1.2200000000000002
+            },
+            {
+              "time": 0.66,
+              "x": 0.8899999999999999,
+              "y": 0.8899999999999999
+            },
+            {
+              "time": 1,
+              "x": 0.78,
+              "y": 0.78
+            }
+          ],
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 1,
+              "angle": 37.5
+            }
+          ]
+        }
+      },
+      "slots": {
+        "fx_slot": {
+          "rgba": [
+            {
+              "time": 0,
+              "color": "c850ffcc"
+            },
+            {
+              "time": 0.5,
+              "color": "50c8ffcc"
+            },
+            {
+              "time": 1,
+              "color": "c850ffcc"
+            }
+          ]
+        }
+      }
+    },
+    "strike": {
+      "bones": {
+        "main": {
+          "scale": [
+            {
+              "time": 0,
+              "x": -0.54,
+              "y": -0.54
+            },
+            {
+              "time": 0.1,
+              "x": 2.1,
+              "y": 2.1
+            },
+            {
+              "time": 0.2,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 0.8,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 1,
+              "x": -1.2000000000000002,
+              "y": -1.2000000000000002
+            }
+          ]
+        }
+      },
+      "slots": {
+        "fx_slot": {
+          "rgba": [
+            {
+              "time": 0,
+              "color": "c850ff00"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2,
+              "color": "c850ffff"
+            },
+            {
+              "time": 0.8,
+              "color": "c850ffcc"
+            },
+            {
+              "time": 1,
+              "color": "c850ff00"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

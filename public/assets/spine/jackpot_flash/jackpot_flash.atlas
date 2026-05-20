@@ -1,0 +1,11 @@
+jackpot_flash.png
+size: 512,512
+filter: Linear,Linear
+repeat: none
+jackpot_flash
+  rotate: false
+  xy: 2, 2
+  size: 508, 508
+  orig: 508, 508
+  offset: 0, 0
+  index: -1

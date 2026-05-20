@@ -1,0 +1,68 @@
+{
+  "bundles": [
+    {
+      "name": "boot",
+      "assets": {
+        "background": "assets/splash/static/_src/back.png",
+        "fog": "assets/splash/static/_src/fog.png",
+        "splash_logo": "assets/splash/static/_src/splash_logo.png",
+        "loading": "assets/splash/animated/loading.json"
+      }
+    },
+    {
+      "name": "base",
+      "assets": {
+        "Birch Std": "assets/fonts/BirchStd.ttf",
+        "Forte": "assets/fonts/FORTE.TTF",
+        "Poppins SemiBold": "assets/fonts/Poppins-SemiBold.ttf",
+        "Poppins Bold": "assets/fonts/Poppins-Bold.ttf",
+        "Inter Regular": "assets/fonts/Inter-Regular.ttf",
+        "Inter Medium": "assets/fonts/Inter-Medium.ttf",
+
+        "bats": "assets/base/background/animated/bats/bats_animated.json",
+        "flies_appear": "assets/base/background/animated/flies/appear/flies_appear.json",
+        "flies_loop": "assets/base/background/animated/flies/loop/flies_loop-0.json",
+
+        "symbols_static": "assets/base/symbols/static/symbols_static.json",
+
+        "frame": "assets/base/slotMachine/static/_src/frame.png",
+        "frame_background": "assets/base/slotMachine/static/_src/frame_back.png",
+        "slot_logo": "assets/base/slotMachine/static/_src/slot_logo.png",
+
+        "ui_icons": "assets/base/ui/_src/iconsUI.json"
+      }
+    },
+    {
+      "name": "win",
+      "assets": {
+        "j_animated": "assets/base/symbols/animated/J/j_animated.json",
+        "q_animated": "assets/base/symbols/animated/Q/q_animated.json",
+        "k_animated": "assets/base/symbols/animated/K/k_animated.json",
+        "a_animated": "assets/base/symbols/animated/A/a_animated.json",
+        "wolf_animated": "assets/base/symbols/animated/Wolf/wolf_animated.json",
+        "queen_animated": "assets/base/symbols/animated/Queen/queen_animated.json",
+        "king_animated": "assets/base/symbols/animated/King/king_animated.json",
+        "win_vfx": "assets/base/win/winVFX-0.json"
+      }
+    },
+    {
+      "name": "info",
+      "assets": {
+        "paytable": "assets/base/info/static/paytable/paytable.json",
+        "pattern_lines": "assets/base/info/static/_src/lines.png"
+      }
+    },
+    {
+      "name": "bonus",
+      "assets": {
+        "chest_animated_0": "assets/bonus/chest/animated/chest_animated-0.json",
+        "chest_animated_1": "assets/bonus/chest/animated/chest_animated-1.json",
+        "bonus_bg": "assets/bonus/background/static/_src/bonus_game.png",
+        "bonus_bg_back": "assets/bonus/background/static/_src/bonus_game_back.png",
+        "bonus_stairs": "assets/bonus/background/static/_src/bonus_stairs.png",
+        "prizes_static": "assets/bonus/prizes/allPrizes.json",
+        "loadingBar": "assets/bonus/loadingBar/loadingBar.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+thunder_ring.png
+size: 256,256
+filter: Linear,Linear
+repeat: none
+thunder_ring
+  rotate: false
+  xy: 2, 2
+  size: 252, 252
+  orig: 252, 252
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,11 @@
+thunder_bolt_v4.png
+size: 256,512
+filter: Linear,Linear
+repeat: none
+thunder_bolt
+  rotate: false
+  xy: 2, 2
+  size: 252, 508
+  orig: 252, 508
+  offset: 0, 0
+  index: -1
